@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>你的卡片标题</title>
+
+    <!-- 微信卡片信息 -->
+    <meta property="og:title" content="你的卡片标题">阿白资源合集
+    <meta property="og:description" content="你的卡片描述">免费AI学习资料工具软件 长期更新
+    <meta property="og:image" content="https://你的卡片图片地址.jpg">https://www.imgur.la/images/2026/04/17/c39b00931fd6ed5f21900113dc3de896.jpg
+    <meta property="og:type" content="website">
+
+    <!-- 自动跳转飞书 -->
+    <meta http-equiv="refresh" content="0;url=https://e0u18li7a6q.feishu.cn/docx/MzZEdJueloD93XxmQzxcZHDPn">
+</head>
+<body>
+    正在跳转，请稍候...
+</body>
+</html>
